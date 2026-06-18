@@ -1,9 +1,9 @@
-Package: com.hopeless.autoflex
-Name: autoflex
+Package: com.deerspotter.autoflex
+Name: AutoFLEX
 Version: 0.0.1
-Architecture: iphoneos-arm
-Description: An awesome MobileSubstrate tweak!
-Maintainer: hopeless
-Author: hopeless
+Architecture: iphoneos-arm64
+Description: Auto inject FLEX into iOS apps.
+Maintainer: DeerSpotter
+Author: DeerSpotter
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000)
