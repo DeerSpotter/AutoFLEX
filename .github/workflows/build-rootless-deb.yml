@@ -16,6 +16,12 @@ jobs:
         with:
           submodules: recursive
 
+      - name: Fetch FLEX source
+        run: |
+          rm -rf src
+          git clone --depth 1 https://github.com/FLEXTool/FLEX.git src
+          test -f src/Classes/Manager/FLEXManager.h
+
       - name: Install Theos
         run: |
           brew install ldid dpkg make xz
